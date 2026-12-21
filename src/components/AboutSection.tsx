@@ -1,6 +1,18 @@
 "use client";
 
+import { useState } from "react";
+
+const DRIVE_FILE_ID = "1zOuWO--TGFX6AhVDjUCtqEhDzCEjJKOW";
+const IMAGE_SOURCES = [
+  `https://drive.google.com/thumbnail?id=${DRIVE_FILE_ID}&sz=w1200`,
+  `https://lh3.googleusercontent.com/d/${DRIVE_FILE_ID}`,
+  `https://drive.usercontent.google.com/download?id=${DRIVE_FILE_ID}&export=view`,
+  `https://drive.google.com/uc?export=view&id=${DRIVE_FILE_ID}`,
+];
+
 export function AboutSection() {
+  const [sourceIndex, setSourceIndex] = useState(0);
+
   return (
     <section id="nosotros" className="relative w-full py-10 sm:py-14">
       <div className="w-full px-3 sm:px-6 lg:px-8">
@@ -17,11 +29,23 @@ export function AboutSection() {
 
             <div className="lg:col-span-5">
               <div className="overflow-hidden rounded-2xl border border-[#651884]/70 bg-[#000000]">
-                <img
-                  src="https://scontent.flpb3-1.fna.fbcdn.net/v/t39.30808-6/527717427_559636557232977_1645018003687166314_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x1080&ctp=s1080x1080&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=5MHI-nfPFykQ7kNvwFY1Pqv&_nc_oc=Adop3wsps8U4P78uUKLqnGtWNXuuBYe4Hc9oumCyPu392ilEIlGnTtvRjfmOx-TVJFw&_nc_zt=23&_nc_ht=scontent.flpb3-1.fna&_nc_gid=kWfi0M0eUQ2ADUwA8a2sVw&_nc_ss=7b3a8&oh=00_AQWtJxi0KLLn8Jb6VS9WBpN4KSvi1cJu8WgzTcgvSAF3Ag&oe=6B2212A8"
-                  alt="Un aliado estratégico en logística y comercio exterior"
-                  className="h-72 w-full object-cover sm:h-80 lg:h-96"
-                />
+                {sourceIndex < IMAGE_SOURCES.length ? (
+                  <img
+                    src={IMAGE_SOURCES[sourceIndex]}
+                    alt="Un aliado estratégico en logística y comercio exterior"
+                    referrerPolicy="no-referrer"
+                    className="h-72 w-full object-cover sm:h-80 lg:h-96"
+                    onError={() => setSourceIndex((prev) => prev + 1)}
+                  />
+                ) : (
+                  <iframe
+                    src={`https://drive.google.com/file/d/${DRIVE_FILE_ID}/preview`}
+                    title="Un aliado estratégico en logística y comercio exterior"
+                    className="h-72 w-full border-0 sm:h-80 lg:h-96"
+                    allow="autoplay; fullscreen"
+                    allowFullScreen
+                  />
+                )}
               </div>
             </div>
           </div>

@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import Link from "next/link";
 import { X } from "lucide-react";
 import { SITE_CONFIG } from "@/lib/site-config";
 import { QuoteFormSection } from "@/components/QuoteFormSection";
@@ -77,12 +76,6 @@ export function HeroSection() {
             >
               Solicitar cotización
             </button>
-            <Link
-              href="/contacto"
-              className="inline-flex items-center justify-center rounded-full border border-[#FF8B00]/80 bg-[#141518]/80 px-6 py-3.5 text-sm font-semibold text-[#FF8B00] transition hover:bg-[#FF8B00]/20 sm:text-base"
-            >
-              Ir a contacto
-            </Link>
           </div>
         </div>
       </div>

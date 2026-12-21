@@ -124,7 +124,7 @@ export const CLIENT_MEDIA_ITEMS: ClientMediaItem[] = [
   {
     id: "cliente-3",
     type: "video",
-    src: "/videos/cliente-1.mp4",
+    src: "https://drive.google.com/file/d/1ZFpXN1Q5MudiJrOtSl94GQ50qUe5J8ZO/view?usp=sharing",
     title: "Video de Cliente · VVA Logistics SRL",
     caption: "Video de cliente / seguimiento",
   },

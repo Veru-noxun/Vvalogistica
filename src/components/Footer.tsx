@@ -11,11 +11,11 @@ export function Footer() {
         <div className="grid w-full gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {/* Columna 1: Marca y eslogan */}
           <div className="space-y-3">
-            <div className="relative h-12 w-28 overflow-hidden rounded-xl border border-[#FF8B00]/65 bg-[#000000] shadow-md">
+            <div className="relative h-16 w-16 overflow-hidden rounded-xl border border-[#FF8B00]/65 bg-white shadow-md">
               <img
-                src="/images/logo-clean.jpg"
+                src="/images/logo-vva-drive.png"
                 alt="Logo VVA Logistics SRL"
-                className="h-full w-full object-contain p-1"
+                className="h-full w-full object-contain"
               />
             </div>
             <div>

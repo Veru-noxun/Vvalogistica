@@ -1,5 +1,3 @@
-import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
@@ -11,16 +9,6 @@ export default function CatalogoPage() {
       <Navbar />
       <div className="animate-subtle-enter w-full py-10 sm:py-14">
         <div className="w-full px-3 sm:px-6 lg:px-8">
-          <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
-            <Link
-              href="/servicios"
-              className="inline-flex items-center gap-2 rounded-full border border-[#651884] bg-[#000000]/90 px-4 py-1.5 text-xs font-semibold text-purple-100 backdrop-blur-md transition hover:border-[#FF8B00] hover:text-[#FF8B00]"
-            >
-              <ArrowLeft className="h-3.5 w-3.5" />
-              Volver a Servicios
-            </Link>
-          </div>
-
           {/* Contenedor completo del Catálogo de Servicios */}
           <div className="w-full rounded-2xl border border-[#651884]/80 bg-[#000000]/92 p-6 shadow-[0_10px_35px_rgba(101,24,132,0.3)] backdrop-blur-md sm:p-8">
             <div className="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">

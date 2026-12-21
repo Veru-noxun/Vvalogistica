@@ -14,13 +14,12 @@ export function Navbar() {
   const isNosotros = pathname === "/nosotros";
   const isServicios = pathname === "/servicios";
   const isCatalogo = pathname === "/catalogo";
-  const isContacto = pathname === "/contacto";
 
   const navItems = [
     {
       label: "Inicio",
       href: "/#inicio",
-      active: !isNosotros && !isServicios && !isCatalogo && !isContacto,
+      active: !isNosotros && !isServicios && !isCatalogo,
     },
     { label: "Nosotros", href: "/nosotros", active: isNosotros },
     { label: "Servicios", href: "/servicios", active: isServicios },
@@ -29,7 +28,6 @@ export function Navbar() {
       href: "/catalogo",
       active: isCatalogo,
     },
-    { label: "Contacto", href: "/contacto", active: isContacto },
   ];
 
   useEffect(() => {
@@ -52,22 +50,22 @@ export function Navbar() {
 
   return (
     <>
-      <header className="sticky top-0 z-50 w-full border-b border-[#651884]/80 bg-[#000000]/95 backdrop-blur-md">
+      <header className="sticky top-0 z-50 w-full border-b-4 border-[#A347D3] bg-[#000000]/95 backdrop-blur-md">
         <div className="flex w-full items-center justify-between px-3 py-3 sm:px-6 lg:px-8">
           {/* Logo y Nombre */}
           <Link href="/" className="flex items-center gap-3">
-            <div className="relative h-11 w-24 overflow-hidden rounded-xl border border-[#FF8B00]/70 bg-[#000000] shadow-md">
+            <div className="relative h-20 w-20 overflow-hidden rounded-xl border border-[#FF8B00]/70 bg-white shadow-md sm:h-28 sm:w-28">
               <img
-                src="/images/logo-clean.jpg"
+                src="/images/logo-vva-drive.png"
                 alt="Logo VVA Logistics SRL"
-                className="h-full w-full object-contain p-1"
+                className="h-full w-full object-contain"
               />
             </div>
             <div>
-              <p className="font-serif-display text-base font-bold text-white sm:text-lg">
+              <p className="font-serif-display text-xl font-bold text-white sm:text-[26px]">
                 {SITE_CONFIG.brandName}
               </p>
-              <p className="text-[9px] font-bold tracking-[0.14em] text-[#FF8B00] uppercase sm:text-[10px]">
+              <p className="text-[11px] font-bold tracking-[0.14em] text-[#FF8B00] uppercase sm:text-[13px]">
                 {SITE_CONFIG.brandSubtitle}
               </p>
             </div>
