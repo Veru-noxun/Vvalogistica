@@ -46,7 +46,7 @@ export interface ClientMediaItem {
 export const SITE_CONFIG = {
   brandName: "VVA Logistics SRL",
   brandShort: "VVA Logistics SRL",
-  brandSubtitle: "FREIGHT FORWARDING · COMERCIO EXTERIOR",
+  brandSubtitle: "FREIGHT FORWARDING - AGENTE DE CARGA INTERNACIONAL",
   legalName: "VVA Logistics SRL",
   tagline: '"Eficientes para gente exigente"',
   heroBadge: "VVA Logistics SRL · Freight Forwarding · Logística Internacional",
