@@ -49,7 +49,7 @@ export const SITE_CONFIG = {
   brandSubtitle: "FREIGHT FORWARDING - AGENTE DE CARGA INTERNACIONAL",
   legalName: "VVA Logistics SRL",
   tagline: '"Eficientes para gente exigente"',
-  heroBadge: "VVA Logistics SRL · Freight Forwarding · Logística Internacional",
+  heroBadge: "FREIGHT FORWARDING - AGENTE DE CARGA INTERNACIONAL",
   heroTitle: "VVA Logistics SRL — Comercio Exterior Sin Fronteras",
   heroDescription:
     "En VVA Logistics SRL somos especialistas en Freight Forwarding, logística internacional y gestión de operaciones de comercio exterior. Soluciones integrales para empresas, emprendedores y particulares desde la búsqueda de proveedores hasta la entrega en destino.",
